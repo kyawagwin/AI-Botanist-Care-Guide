@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@layer base {
+  .markdown-body h1 { @apply text-3xl font-serif mb-6 mt-10 text-[#1A1A1A]; }
+  .markdown-body h2 { @apply text-2xl font-serif mb-4 mt-8 text-[#1A1A1A]; }
+  .markdown-body h3 { @apply text-xl font-serif mb-3 mt-6 text-[#1A1A1A]; }
+  .markdown-body p { @apply mb-4 leading-relaxed text-[#1A1A1A]/80; }
+  .markdown-body ul { @apply list-disc pl-5 mb-6 text-[#1A1A1A]/80; }
+  .markdown-body li { @apply mb-2; }
+  .markdown-body strong { @apply font-semibold text-[#1A1A1A]; }
+  .markdown-body blockquote { @apply border-l-4 border-[#5A5A40]/20 pl-4 italic my-6 text-[#1A1A1A]/60; }
+}

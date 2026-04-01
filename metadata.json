@@ -1,0 +1,7 @@
+{
+  "name": "AI Botanist Care Guide",
+  "description": "Identify flowers from photos and get comprehensive care guides using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
